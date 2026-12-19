@@ -10,7 +10,12 @@ regenerate with the output directory from the src branch
 
 ## Setup
 
-This project uses [Poetry](https://python-poetry.org).
+This project uses [conda-workspaces](https://conda-incubator.github.io/conda-workspaces).
+
+```bash
+$ conda workspace install
+$ conda workspace shell
+```
 
 ## External Content
 

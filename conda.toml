@@ -1,0 +1,15 @@
+[workspace]
+name = "danyeaw.github.io"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = ">=3.15"
+nikola = ">=8.3.1"
+ghp-import = ">=2.1.0"
+
+[tasks]
+new-post = "nikola new_post"
+build = "nikola build"
+check-links = "nikola check -l"
+check-files = "nikola check -f"

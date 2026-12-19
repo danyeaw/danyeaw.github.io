@@ -6,4 +6,4 @@ cache
 __pycache__
 output
 .idea/
-.venv/
+.conda/
