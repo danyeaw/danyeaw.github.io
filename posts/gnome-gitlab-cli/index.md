@@ -2,6 +2,7 @@
 .. title: GNOME GitLab CLI
 .. slug: gnome-gitlab-cli
 .. date: 2025-11-28 15:54:51 UTC-05:00
+.. updated: 2026-12-31 13:38:00 UTC-05:00
 .. tags: GNOME
 .. category: Linux
 .. link: 
