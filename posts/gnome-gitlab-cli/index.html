@@ -127,15 +127,14 @@ through. GitLab does have a CLI tool as well called <code>glab</code>.</p>
 <p>Clement Sam started <code>glab</code> as an open source project, and then GitLab adopted
 it in 2022. By default it wants to connect to gitlab.com using SSH, here's 
 how you can set it up using GNOME GitLab and HTTPS.</p>
-<p>First <a href="https://gitlab.gnome.org/-/user_settings/personal_access_tokens?scopes=api%2Cwrite_repository">create a new personal access token</a>
-with <code>write_repository</code> and <code>api</code> scopes.</p>
+<p>Set GNOME GitLab as the default host, prefer HTTPS, and sign in:</p>
 <div class="code"><pre class="code literal-block">glab<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>-g<span class="w"> </span>host<span class="w"> </span>gitlab.gnome.org
 glab<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>-g<span class="w"> </span>git_protocol<span class="w"> </span>https
-glab<span class="w"> </span>auth<span class="w"> </span>login<span class="w"> </span>--use-keyring<span class="w"> </span>--hostname<span class="w"> </span>gitlab.gnome.org
+glab<span class="w"> </span>auth<span class="w"> </span>login<span class="w"> </span>--hostname<span class="w"> </span>gitlab.gnome.org
 </pre></div>
 
-<p>Authenticate with your token that you just created. That's it-enjoy
-contributing to GNOME!</p>
+<p>This opens your browser for OAuth sign-in.</p>
+<p>That's it—enjoy contributing to GNOME!</p>
     </div>
     <aside class="postpromonav"><nav><ul itemprop="keywords" class="tags">
 <li><a class="tag p-category" href="../../categories/gnome/" rel="tag">GNOME</a></li>
@@ -150,7 +149,7 @@ contributing to GNOME!</p>
 
 
         </section></article><!--End of body content--><footer id="footer">
-            Contents © 2025         <a href="mailto:dan@yeaw.me">Dan Yeaw</a> - Powered by         <a href="https://getnikola.com" rel="nofollow">Nikola</a>         
+            Contents © 2026         <a href="mailto:dan@yeaw.me">Dan Yeaw</a> - Powered by         <a href="https://getnikola.com" rel="nofollow">Nikola</a>         
             
             
         </footer>

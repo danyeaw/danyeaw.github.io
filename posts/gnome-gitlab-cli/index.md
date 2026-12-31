@@ -34,15 +34,14 @@ Clement Sam started `glab` as an open source project, and then GitLab adopted
 it in 2022. By default it wants to connect to gitlab.com using SSH, here's 
 how you can set it up using GNOME GitLab and HTTPS.
 
-First [create a new personal access token](https://gitlab.gnome.org/-/user_settings/personal_access_tokens?scopes=api%2Cwrite_repository)
-with `write_repository` and `api` scopes.
-
+Set GNOME GitLab as the default host, prefer HTTPS, and sign in:
 
 ```bash
 glab config set -g host gitlab.gnome.org
 glab config set -g git_protocol https
-glab auth login --use-keyring --hostname gitlab.gnome.org
+glab auth login --hostname gitlab.gnome.org
 ```
 
-Authenticate with your token that you just created. That's it-enjoy
-contributing to GNOME!
+This opens your browser for OAuth sign-in.
+
+That's it—enjoy contributing to GNOME!
